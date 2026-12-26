@@ -1,4 +1,7 @@
 # Ürün Takip Sistemi
+<img src="Görüntüler/1.png">
+<img src="Görüntüler/2.png">
+<img src="Görüntüler/3.png">
 
 Python ile geliştirilmiş, temel ürün yönetimi ve stok takibi işlemlerini gerçekleştiren bir masaüstü uygulamasıdır.
 
